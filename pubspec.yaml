@@ -1,8 +1,8 @@
 name: transaction_sms_parser
 description: "A powerful Dart/Flutter package for parsing transaction SMS messages from banks, payment apps, and digital wallets. Extract amounts, account info, card details, wallet providers, merchant names, and balances."
 version: 0.0.1
-repository: https://github.com/skmabudalam/transaction_sms_parser
-issue_tracker: https://github.com/skmabudalam/transaction_sms_parser/issues
+repository: https://github.com/Pavel401/transaction_sms_parser
+issue_tracker: https://github.com/Pavel401/transaction_sms_parser/issues
 
 environment:
   sdk: ^3.9.2
